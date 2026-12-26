@@ -1,0 +1,16 @@
+/bin/
+/dist/
+/out/
+/release/
+/sample - Folder Prefix/
+*.tmp
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

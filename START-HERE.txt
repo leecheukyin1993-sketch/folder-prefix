@@ -1,0 +1,39 @@
+Folder Prefix 1.0.0   |   简体中文 / English
+
+先试样本
+1. 完整解压到可写入的普通本地目录。双击 FolderPrefix.exe（窗口程序）。
+2. 把解压后的 sample 文件夹拖进窗口。先不要选自己的重要资料。
+3. 默认规则下 3 个文件可复制、2 个重名。选择“上两级”，5 个文件都可复制。
+4. 点击“开始复制”，检查数量和输出路径，再确认。默认会新建 sample - Folder Prefix。
+5. 核对结果。“导出清单”可将 CSV 或 JSON 保存到源目录和输出目录之外。
+
+选择“上两级”时的示例
+  East\Pump-01\Inspection.txt  ->  East_Pump-01_Inspection.txt
+  West\Pump-01\Inspection.txt  ->  West_Pump-01_Inspection.txt
+
+要点
+- 只复制，原件不动。默认跳过重名组；自动编号可在再次运行时产生额外副本。
+- 扩展名筛选决定复制范围，搜索框只筛选显示。更改源文件后请按 F5 重扫。
+- 取消会保留已经完成的文件。导出清单后再调整规则，避免丢失当前结果视图。
+- 仅支持受信任的普通本地文件夹。源与输出不得相同或互相包含。
+- 跳过链接、隐藏项、点开头的项目、离线和加密文件。超长路径会跳过或提示。
+- fp.exe 是可选命令行工具。程序不需要安装。Windows 10/11，.NET Framework 4.8 或更高版本。
+- 此版本未进行代码签名。请核对下载来源和 SHA256SUMS.txt。卸载时直接移除程序，先保留所需副本及清单。
+
+Try it on the sample
+1. Extract the entire archive to a writable local folder. Run FolderPrefix.exe.
+2. Drag the included sample folder into the window. On the first preview, 3 files are ready and 2 conflict.
+3. Select Last two. All 5 should now be ready. Check the paths, click Copy files and confirm.
+4. Open the sibling folder "sample - Folder Prefix". Export the full CSV or JSON list outside both folders.
+
+Notes
+- Copy only. No overwriting. Auto-number can produce additional copies when you repeat a job.
+- Extensions affect the copy. Search only affects the view. F5 rescans. Cancel keeps completed files.
+- Export before changing rules. Use trusted, separate local folders. No network or nested output paths.
+- Links, hidden and dot items, offline and encrypted files are skipped. Path limits apply.
+- Windows 10/11 with .NET Framework 4.8 or later. No setup. fp.exe is an optional CLI.
+- Unsigned. Verify the download source and SHA256SUMS.txt. Keep wanted outputs before removing the app.
+
+PowerShell
+  .\fp.exe .\sample .\DemoOutput --depth 2
+  .\fp.exe .\sample .\DemoOutput --depth 2 --apply --report .\results.json
