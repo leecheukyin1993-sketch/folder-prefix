@@ -1,22 +1,27 @@
-# Folder Prefix · 按目录名汇总文件
+<p align="center"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix.png" width="76" alt=""></p>
+<h1 align="center">Folder Prefix</h1>
+<p align="center"><strong>把多层文件夹里的文件复制到一处，用目录名标明来源。</strong></p>
+<p align="center"><a href="README.md">English</a> · Windows 10/11 · .NET Framework 4.8+ · <a href="LICENSE">MIT</a></p>
+<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-zh.png" width="286" alt="下载 Windows 免安装版 ZIP"></a></p>
+<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0">v1.0.0 版本说明</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml"><img src="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml/badge.svg?branch=main" alt="Windows checks"></a></p>
 
-[English](README.md) · Windows 10/11 · .NET Framework 4.8 及以上 · [MIT](LICENSE)
+**先预览，确认后再复制。** 原件留在原处，已有文件不会被覆盖。桌面版和命令行都支持逐字节校验副本，并可导出 CSV 或 JSON 清单。
 
-**[下载 Windows 免安装版 · v1.0.0](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip)** · [版本说明](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0) · [SHA-256 校验值](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt)
+### 两份同名巡检记录，怎样看出来自哪个区？
 
-把散落在多层文件夹里的照片、表格、文档复制到同一个目录，让文件名保留来源。先预览，确认后复制，原件留在原处。操作前后都可以导出清单。
+把压缩包里的 `sample` 拖进窗口。东区和西区都有一个 `Pump-01`，只取「上一级」时会重名。选择「上两级」就能带上区域名。
 
-例如选中包含「东区」和「西区」的目录，点击「上两级」。
-
-| 原相对路径 | 输出文件名 |
+| 原相对路径 | 汇总后的文件名 |
 | --- | --- |
-| 东区\1号泵站\IMG_001.jpg | 东区_1号泵站_IMG_001.jpg |
-| 西区\1号泵站\IMG_001.jpg | 西区_1号泵站_IMG_001.jpg |
-| 东区\2号泵站\记录.pdf | 东区_2号泵站_记录.pdf |
+| `East\Pump-01\Inspection.txt` | `East_Pump-01_Inspection.txt` |
+| `West\Pump-01\Inspection.txt` | `West_Pump-01_Inspection.txt` |
 
-![中文界面，示例中的两项因同名被标出](docs/demo-zh.png)
+![样本实测，3 个可复制、2 个重名，改用上两级后 5 个均复制成功](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix-demo-zh.gif)
+
+[查看静态截图](docs/demo-zh.png) · 演示省略了确认弹窗，实际复制前请核对输出目录。
 
 ## 用附带样本试一次
+
 
 1. 下载 [FolderPrefix-v1.0.0-windows.zip](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip)，完整解压到可写入的本地文件夹。源码压缩包不含程序。
 2. 双击 **FolderPrefix.exe**。初始界面有 7 条演示数据，不会写入文件。把解压包内的 **sample** 文件夹拖到窗口中，换成实际的 5 个样本文件。
@@ -82,3 +87,7 @@ Windows PowerShell 5.1、.NET Framework 4.8 及以上。无须安装 Visual Stud
 编译输出位于 `bin`。打包命令写入新的 `dist`，并逐个核对压缩包内的文件。[测试说明](docs/TESTING.md) · [发布步骤](docs/RELEASING.md) · [版本记录](CHANGELOG.md)。
 
 需求参考 [PowerToys #8484](https://github.com/microsoft/PowerToys/issues/8484)。这是独立工具。
+
+## 反馈使用场景
+
+[提交问题或建议](https://github.com/leecheukyin1993-sketch/folder-prefix/issues/new/choose)。欢迎用虚构的文件夹名写出原路径和想要的文件名。请勿上传原始业务资料或未经脱敏的清单。

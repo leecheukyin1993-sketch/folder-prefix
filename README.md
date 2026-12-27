@@ -1,22 +1,27 @@
-# Folder Prefix
+<p align="center"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix.png" width="76" alt=""></p>
+<h1 align="center">Folder Prefix</h1>
+<p align="center"><strong>Copy files from subfolders into one folder. Keep their origins in the filenames.</strong></p>
+<p align="center"><a href="README.zh-CN.md">简体中文</a> · Windows 10/11 · .NET Framework 4.8+ · <a href="LICENSE">MIT</a></p>
+<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-en.png" width="286" alt="Download for Windows (portable ZIP)"></a></p>
+<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0">v1.0.0 release notes</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml"><img src="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml/badge.svg?branch=main" alt="Windows checks"></a></p>
 
-[简体中文](README.zh-CN.md) · Windows 10/11 · .NET Framework 4.8+ · [MIT](LICENSE)
+**Preview names before copying.** Originals stay in place and existing files are never overwritten. Both the desktop app and CLI verify each copy byte for byte and can export a CSV or JSON list.
 
-**[Download for Windows · v1.0.0](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip)** · [Release notes](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0) · [SHA-256](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt)
+### Two inspections, one filename. Which region did each come from?
 
-**Copy files from a directory tree into one folder without losing their origin.** Preview the names, choose how to handle collisions, and export a CSV or JSON list. Neither the desktop app nor the CLI moves or renames the originals.
+Drop the included `sample` folder into the window. Both regions have a `Pump-01` folder. **Parent** gives the same name twice. Choose **Last two** to include the region.
 
-For example, select the folder that contains `East` and `West`. Choose **Last two**.
-
-| Relative source | Flat output |
+| Source inside `sample` | Copy in the output folder |
 | --- | --- |
 | `East\Pump-01\Inspection.txt` | `East_Pump-01_Inspection.txt` |
 | `West\Pump-01\Inspection.txt` | `West_Pump-01_Inspection.txt` |
-| `East\Pump-02\Measurements.csv` | `East_Pump-02_Measurements.csv` |
 
-![Folder Prefix desktop preview with two directory levels selected](docs/demo-en.png)
+![Sample run with 3 ready and 2 conflicts, then 5 files copied using Last two](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix-demo.gif)
+
+[Static preview](docs/demo-en.png) · The demo skips the confirmation dialog. Check the destination before confirming.
 
 ## Try it in a minute
+
 
 1. Download [FolderPrefix-v1.0.0-windows.zip](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip) and extract it into a writable local directory. The source ZIP contains no executables.
 2. Open **FolderPrefix.exe**. The first screen shows seven example entries. Drop the included **sample** folder onto the window to try it with five real files.
@@ -81,3 +86,7 @@ Use a Windows checkout with .NET Framework 4.8 or later and Windows PowerShell 5
 Builds go to `bin`. The last command creates archives and hashes in a fresh `dist`. See [tests and limits](docs/TESTING.md), [release instructions](docs/RELEASING.md), [changelog](CHANGELOG.md) and [contributing](CONTRIBUTING.md).
 
 Inspired by real batch-renaming workflows in [PowerToys #8484](https://github.com/microsoft/PowerToys/issues/8484). Folder Prefix is an independent project.
+
+## Share a workflow
+
+[Report a problem or suggest a naming rule](https://github.com/leecheukyin1993-sketch/folder-prefix/issues/new/choose). A made-up source path and your preferred output name are enough. Please omit private filenames and unredacted reports.
