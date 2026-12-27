@@ -1,13 +1,15 @@
-<p align="center"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix.png" width="76" alt=""></p>
-<h1 align="center">Folder Prefix</h1>
-<p align="center"><strong>Copy files from subfolders into one folder. Keep their origins in the filenames.</strong></p>
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · Windows 10/11 · .NET Framework 4.8+ · <a href="LICENSE">MIT</a></p>
-<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-en.png" width="286" alt="Download for Windows (portable ZIP)"></a></p>
+
+![Folder Prefix copies 001.jpg from the Beijing and Shanghai folders into one folder as Beijing_001.jpg and Shanghai_001.jpg.](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/how-it-works-en.jpg)
+
+<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-en.png?v=2" width="304" alt="Download for Windows (portable ZIP)"></a></p>
 <p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0">v1.0.0 release notes</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml"><img src="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml/badge.svg?branch=main" alt="Windows checks"></a></p>
 
-**Preview names before copying.** Originals stay in place and existing files are never overwritten. Both the desktop app and CLI verify each copy byte for byte and can export a CSV or JSON list.
+**The city names come from the folders.** Drop the folder containing `Beijing` and `Shanghai` into the app. Choose **Parent** to preview `Beijing_001.jpg` and `Shanghai_001.jpg`. Confirm to copy both photos. The originals stay in place.
 
-### Two inspections, one filename. Which region did each come from?
+Existing files are never overwritten. Both the desktop app and CLI verify each copy byte for byte and can export a CSV or JSON list.
+
+## Live demo · What if the parent folders have the same name?
 
 Drop the included `sample` folder into the window. Both regions have a `Pump-01` folder. **Parent** gives the same name twice. Choose **Last two** to include the region.
 

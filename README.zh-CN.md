@@ -1,13 +1,15 @@
-<p align="center"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix.png" width="76" alt=""></p>
-<h1 align="center">Folder Prefix</h1>
-<p align="center"><strong>把多层文件夹里的文件复制到一处，用目录名标明来源。</strong></p>
 <p align="center"><a href="README.md">English</a> · Windows 10/11 · .NET Framework 4.8+ · <a href="LICENSE">MIT</a></p>
-<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-zh.png" width="286" alt="下载 Windows 免安装版 ZIP"></a></p>
+
+![Folder Prefix 把北京、上海两个文件夹里的 001.jpg 复制到一起，副本分别叫北京_001.jpg 和上海_001.jpg。](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/how-it-works-zh.jpg)
+
+<p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-zh.png?v=2" width="304" alt="下载 Windows 免安装版 ZIP"></a></p>
 <p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0">v1.0.0 版本说明</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml"><img src="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml/badge.svg?branch=main" alt="Windows checks"></a></p>
 
-**先预览，确认后再复制。** 原件留在原处，已有文件不会被覆盖。桌面版和命令行都支持逐字节校验副本，并可导出 CSV 或 JSON 清单。
+**地名取自文件夹名。** 把包含「北京」和「上海」的总文件夹拖进窗口，选「上一级」。预览里，两张 `001.jpg` 分别变成 `北京_001.jpg` 和 `上海_001.jpg`。确认后才复制，原图留在原处。
 
-### 两份同名巡检记录，怎样看出来自哪个区？
+已有文件不会被覆盖。桌面版和命令行均逐字节校验副本，支持导出 CSV 或 JSON 清单。
+
+## 实际操作演示 · 上一级仍然重名怎么办？
 
 把压缩包里的 `sample` 拖进窗口。东区和西区都有一个 `Pump-01`，只取「上一级」时会重名。选择「上两级」就能带上区域名。
 
