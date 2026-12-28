@@ -1,29 +1,28 @@
 <p align="center"><a href="README.md">English</a> · Windows 10/11 · .NET Framework 4.8+ · <a href="LICENSE">MIT</a></p>
 
-![Folder Prefix 把北京、上海两个文件夹里的 001.jpg 复制到一起，副本分别叫北京_001.jpg 和上海_001.jpg。](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/how-it-works-zh.jpg)
+![Folder Prefix 把两份作业.docx 复制到一个文件夹，按原文件夹名分别命名为小林_作业.docx 和小周_作业.docx](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/how-it-works-zh.jpg?v=3)
 
 <p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-zh.png?v=2" width="304" alt="下载 Windows 免安装版 ZIP"></a></p>
 <p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0">v1.0.0 版本说明</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml"><img src="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml/badge.svg?branch=main" alt="Windows checks"></a></p>
 
-**地名取自文件夹名。** 把包含「北京」和「上海」的总文件夹拖进窗口，选「上一级」。预览里，两张 `001.jpg` 分别变成 `北京_001.jpg` 和 `上海_001.jpg`。确认后才复制，原图留在原处。
+**两份作业都叫 `作业.docx`，放到一起怎么分？** 如果原来就按学生姓名分了文件夹，把「全班作业」整个拖入窗口，选「上一级」。确认后，副本会带上姓名，原件留在原处。
 
-已有文件不会被覆盖。桌面版和命令行均逐字节校验副本，支持导出 CSV 或 JSON 清单。
-
-## 实际操作演示 · 上一级仍然重名怎么办？
-
-把压缩包里的 `sample` 拖进窗口。东区和西区都有一个 `Pump-01`，只取「上一级」时会重名。选择「上两级」就能带上区域名。
-
-| 原相对路径 | 汇总后的文件名 |
+| 原文件位置 | 同一个输出文件夹中的副本 |
 | --- | --- |
-| `East\Pump-01\Inspection.txt` | `East_Pump-01_Inspection.txt` |
-| `West\Pump-01\Inspection.txt` | `West_Pump-01_Inspection.txt` |
+| `全班作业\小林\作业.docx` | `小林_作业.docx` |
+| `全班作业\小周\作业.docx` | `小周_作业.docx` |
 
-![样本实测，3 个可复制、2 个重名，改用上两级后 5 个均复制成功](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix-demo-zh.gif)
+姓名取自文件夹名。程序不会从文档内容识别作者。已有文件不会被覆盖，副本会逐字节校验，还可以导出 CSV 或 JSON 清单。
+
+## 两张打车发票，为什么要取上两级？
+
+小林和小周各有一个「打车」文件夹。只取「上一级」，两张发票都叫 `打车_发票.pdf`。改选「上两级」，预览就变成了 `小林_打车_发票.pdf` 和 `小周_打车_发票.pdf`。
+
+![报销演示，2 个重名文件改用上两级后均已复制并校验](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix-demo-zh.gif?v=3)
 
 [查看静态截图](docs/demo-zh.png) · 演示省略了确认弹窗，实际复制前请核对输出目录。
 
-## 用附带样本试一次
-
+## 用下载包里的另一组样本练习
 
 1. 下载 [FolderPrefix-v1.0.0-windows.zip](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip)，完整解压到可写入的本地文件夹。源码压缩包不含程序。
 2. 双击 **FolderPrefix.exe**。初始界面有 7 条演示数据，不会写入文件。把解压包内的 **sample** 文件夹拖到窗口中，换成实际的 5 个样本文件。

@@ -1,29 +1,28 @@
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · Windows 10/11 · .NET Framework 4.8+ · <a href="LICENSE">MIT</a></p>
 
-![Folder Prefix copies 001.jpg from the Beijing and Shanghai folders into one folder as Beijing_001.jpg and Shanghai_001.jpg.](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/how-it-works-en.jpg)
+![Folder Prefix copies two files named Essay.docx into one folder as Alex_Essay.docx and Sam_Essay.docx](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/how-it-works-en.jpg?v=3)
 
 <p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip"><img src="https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/download-en.png?v=2" width="304" alt="Download for Windows (portable ZIP)"></a></p>
 <p align="center"><a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/tag/v1.0.0">v1.0.0 release notes</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml"><img src="https://github.com/leecheukyin1993-sketch/folder-prefix/actions/workflows/checks.yml/badge.svg?branch=main" alt="Windows checks"></a></p>
 
-**The city names come from the folders.** Drop the folder containing `Beijing` and `Shanghai` into the app. Choose **Parent** to preview `Beijing_001.jpg` and `Shanghai_001.jpg`. Confirm to copy both photos. The originals stay in place.
+**Two students handed in `Essay.docx`.** If each has a folder, drop the whole `Assignments` folder into Folder Prefix and choose **Parent**. Preview the names, then confirm to copy both files. The originals stay in place.
 
-Existing files are never overwritten. Both the desktop app and CLI verify each copy byte for byte and can export a CSV or JSON list.
-
-## Live demo · What if the parent folders have the same name?
-
-Drop the included `sample` folder into the window. Both regions have a `Pump-01` folder. **Parent** gives the same name twice. Choose **Last two** to include the region.
-
-| Source inside `sample` | Copy in the output folder |
+| Original file | Copy in the shared output folder |
 | --- | --- |
-| `East\Pump-01\Inspection.txt` | `East_Pump-01_Inspection.txt` |
-| `West\Pump-01\Inspection.txt` | `West_Pump-01_Inspection.txt` |
+| `Assignments\Alex\Essay.docx` | `Alex_Essay.docx` |
+| `Assignments\Sam\Essay.docx` | `Sam_Essay.docx` |
 
-![Sample run with 3 ready and 2 conflicts, then 5 files copied using Last two](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix-demo.gif)
+Names come from folders. The app does not infer authors from document contents. It never overwrites existing files, verifies each copy byte for byte and can export a CSV or JSON list.
+
+## When one folder name is not enough
+
+Alex and Sam each keep `Receipt.pdf` in a `Taxi` folder. **Parent** would give both copies the name `Taxi_Receipt.pdf`. Choose **Last two** to get `Alex_Taxi_Receipt.pdf` and `Sam_Taxi_Receipt.pdf`.
+
+![Two conflicting receipts copied and verified after selecting Last two](https://raw.githubusercontent.com/leecheukyin1993-sketch/folder-prefix/main/docs/folder-prefix-demo.gif?v=3)
 
 [Static preview](docs/demo-en.png) · The demo skips the confirmation dialog. Check the destination before confirming.
 
-## Try it in a minute
-
+## Try a separate example from the Windows ZIP
 
 1. Download [FolderPrefix-v1.0.0-windows.zip](https://github.com/leecheukyin1993-sketch/folder-prefix/releases/download/v1.0.0/FolderPrefix-v1.0.0-windows.zip) and extract it into a writable local directory. The source ZIP contains no executables.
 2. Open **FolderPrefix.exe**. The first screen shows seven example entries. Drop the included **sample** folder onto the window to try it with five real files.
